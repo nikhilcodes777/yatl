@@ -2,7 +2,7 @@
 pname = yatl
 
 # Source files
-SOURCES = main.c chunk.c memory.c debug.c value.c
+SOURCES = main.c chunk.c memory.c debug.c value.c vm.c
 
 # Object files (convert .c to .o)
 OBJECTS = $(SOURCES:.c=.o)

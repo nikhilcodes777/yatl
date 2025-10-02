@@ -1,4 +1,5 @@
 #include "value.h"
+#include "common.h"
 #include "memory.h"
 #include <stdio.h>
 #include <stdlib.h>
@@ -22,4 +23,4 @@ void freeValueArray(ValueArray *array) {
   FREE_ARRAY(Value, array->values, array->count);
   initValueArray(array);
 }
-void printValue(Value value) { printf("%g", value); }
+void printValue(Value value) { printf("%g" , value); }
